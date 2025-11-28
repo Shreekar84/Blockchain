@@ -1,0 +1,103 @@
+:root {
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --error: #dc2626;
+  --radius: 10px;
+  --max-width: 520px;
+}
+
+* { box-sizing: border-box; }
+
+.regform-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background: var(--bg);
+}
+
+.regform-card {
+  width: 100%;
+  max-width: var(--max-width);
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(17,24,39,0.08);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  /* Ensure all text inside the card is left-aligned */
+  text-align: left;
+}
+
+.regform-title {
+  margin: 0 0 4px 0;
+  font-size: 1.4rem;
+  color: #0f172a;
+}
+
+/* Labels: make block-level and left-aligned */
+.regform-label {
+  display: block;
+  text-align: left;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 6px;
+  margin-bottom: 4px;
+}
+
+.regform-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e6e9ef;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fff;
+  color: #0f172a;
+  transition: border-color .15s ease, box-shadow .15s ease;
+  /* ensure input text is left aligned */
+  text-align: left;
+}
+
+.regform-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.08);
+}
+
+.regform-input.invalid { border-color: var(--error); }
+
+.regform-error {
+  color: var(--error);
+  font-size: 0.85rem;
+  margin-top: 4px;
+  text-align: left;
+}
+
+.regform-button {
+  margin-top: 8px;
+  padding: 12px 14px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: transform .06s ease, box-shadow .12s ease;
+}
+
+.regform-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(37,99,235,0.12);
+}
+
+@media (max-width: 420px) {
+  .regform-card { padding: 18px; gap: 10px; border-radius: 8px; }
+  .regform-title { font-size: 1.2rem; }
+  .regform-input { padding: 10px; }
+}

@@ -1,0 +1,138 @@
+/* Basic styles for AuthForm component (keeps readable card over background) */
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* fallback color while image loads or if missing */
+  background-color: #f5f7fb;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.auth-card {
+  background: lightcyan; /* slight translucency to show bg */
+  padding: 22px;
+  border-radius: 8px;
+  border: 1px solid rgba(15,23,42,0.06);
+  width: 380px;
+  box-shadow: 0 6px 20px rgba(20,20,50,0.06);
+  text-align: center;
+  backdrop-filter: blur(6px); /* subtle blur of background behind card */
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.auth-form label {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-size: 14px;
+  color: #374151;
+}
+
+.auth-form input {
+  padding: 10px 12px;
+  margin-top: 6px;
+  border: 1px solid #e6e9f0;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn.primary {
+  background: #2563eb;
+  color: white;
+  margin-top: 6px;
+}
+
+.google-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+.divider {
+  margin: 12px 0;
+  color: #9ca3af;
+}
+
+.toggle {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+.message {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #ef4444;
+}
+
+/* Signed-in card */
+.signed-in .profile {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar.placeholder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #c7d2fe;
+  color: #1e293b;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.name {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.email {
+  font-size: 13px;
+  color: #475569;
+}
+
+.provider {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.actions {
+  text-align: center;
+}
